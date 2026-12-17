@@ -1,7 +1,7 @@
 ## TP8 — Character Manager GUI & Analisis MVC
 
 ### 1. Screenshot MainWindow
-![Screenshot MainWindow TP8](screenshots/mainwindow_tp8.png)
+![Screenshot MainWindow TP8](image.png)
 
 *Output menampilkan 5 karakter dengan statistik `Total Karakter: 5 | Rata-rata Level: 68.40`.*
 
